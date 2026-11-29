@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "version": "2.3.0",
+  "name": "TTD Autofill",
+  "description": "Special Entry Darshan family profiles and autofill.",
+  "permissions": [
+    "activeTab",
+    "scripting"
+  ],
+  "action": {
+    "default_title": "Open Special Entry Darshan",
+    "default_popup": "editor.html"
+  }
+}
